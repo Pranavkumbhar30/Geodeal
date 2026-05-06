@@ -1,0 +1,56 @@
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+padding: 0;
+background: #f4f7fa;
+}
+header {
+background: #1f3c88;
+color: white;
+text-align: center;
+padding: 20px;
+}
+2
+.container, section {
+width: 80%;
+margin: 20px auto;
+background: white;
+padding: 20px;
+border-radius: 10px;
+box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+input, textarea {
+width: 100%;
+padding: 10px;
+margin: 10px 0;
+border: 1px solid #ccc;
+border-radius: 5px;
+}
+button {
+padding: 10px 20px;
+margin: 10px 5px;
+background: #27ae60;
+color: white;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+}
+button:hover {
+background: #219150;
+}
+.hidden {
+display: none;
+}
+.land-card {
+border: 1px solid #ccc;
+padding: 15px;
+margin: 10px 0;
+border-radius: 8px;
+background: #fafafa;
+}
+footer {
+text-align: center;
+padding: 15px;
+background: #1f3c88;
+color: white;
+}

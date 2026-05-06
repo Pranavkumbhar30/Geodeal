@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GEODEALS - Secure Land Trading Platform</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>GEODEALS</h1>
+<p>Secure Land Buying & Selling Management System</p>
+</header>
+<section id="authSection">
+<div class="container">
+<h2>Register</h2>
+<form id="registerForm">
+<input type="email" id="regEmail" placeholder="Enter Email"
+required>
+<input type="password" id="regPassword" placeholder="6-digit
+Password" maxlength="6" required>
+<button type="submit">Register</button>
+</form>
+<h2>Login</h2>
+<form id="loginForm">
+<input type="email" id="loginEmail" placeholder="Enter
+Email" required>
+<input type="password" id="loginPassword" placeholder="Enter
+Password" required>
+<button type="submit">Login</button>
+</form>
+</div>
+</section>
+<section id="dashboard" class="hidden">
+<h2>Welcome to GEODEALS Dashboard</h2>
+<p>Choose your action:</p>
+<button onclick="showSellForm()">Sell Land</button>
+<button onclick="showBuySection()">Buy Land</button>
+</section>
+1
+<section id="sellSection" class="hidden">
+<h2>Sell Your Land</h2>
+<form id="sellForm">
+<input type="text" id="sellerName" placeholder="Seller Full
+Name" required>
+<input type="text" id="sellerContact"
+placeholder="Seller Contact Number" required>
+<input type="text" id="landLocation" placeholder="Land Location"
+required>
+<input type="text" id="landArea" placeholder="Land Area (sq ft)"
+required>
+<input type="text" id="landPrice" placeholder="Expected Price"
+required>
+<textarea id="landDescription" placeholder="Land Description"
+required></textarea>
+<button type="submit">Submit Land Details</button>
+</form>
+</section>
+<section id="buySection" class="hidden">
+<h2>Available Lands for Purchase</h2>
+<div id="buyerListings"></div>
+</section>
+<footer>
+<p>© 2026 GEODEALS | Secure Property Management System</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
